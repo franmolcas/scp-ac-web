@@ -1,0 +1,42 @@
+[
+  {
+    "id": "SCP-096",
+    "nombre": "El \"Chico Tímido\"",
+    "clase": "Euclid",
+    "mejorValorado": true,
+    "youtubeId": "l_bd3qa8nII",
+    "portada": "",
+    "sitio": "Cubo de acero hermético (5×5×5 m)",
+    "resumen": "Entidad humanoide aislada en una celda sin cámaras. Lo que ocurre cuando alguien llega a ver su rostro, incluso por accidente, desató uno de los incidentes más oscuros de la Fundación.",
+    "notaExtra": "",
+    "anexos": []
+  },
+  {
+    "id": "SCP-173",
+    "nombre": "La Escultura",
+    "clase": "Euclid",
+    "mejorValorado": true,
+    "youtubeId": "ZBw2eIUNPTk",
+    "portada": "",
+    "sitio": "Sitio-19 (traslado en 1993)",
+    "resumen": "Escultura de hormigón, acero y pintura en spray completamente inmóvil mientras se mantiene contacto visual directo. Basta un parpadeo para que ataque al instante.",
+    "notaExtra": "",
+    "anexos": []
+  },
+  {
+    "id": "SCP-682",
+    "nombre": "Reptil Difícil de Destruir",
+    "clase": "Keter",
+    "mejorValorado": true,
+    "youtubeId": "5I6vTJoym8Q",
+    "portada": "",
+    "sitio": "Cámara de acero reforzado (5×5×5 m) en ácido clorhídrico",
+    "resumen": "Entidad reptiliana contenida en una cámara inundada de ácido. Su inteligencia y su odio hacia toda forma de vida inquietan a la Fundación casi tanto como lo que ocurre cuando intentan matarla.",
+    "notaExtra": "",
+    "anexos": [
+      "assets/img/scp-682-1.jpg",
+      "assets/img/scp-682-2.jpg",
+      "assets/img/scp-682-3.jpg"
+    ]
+  }
+]
