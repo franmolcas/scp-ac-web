@@ -1,5 +1,499 @@
 [
   {
+    "id": "SCP-002",
+    "nombre": "El \"Cuarto\" Viviente",
+    "clase": "Euclid",
+    "mejorValorado": false,
+    "youtubeId": "m-HTfmdtGO8",
+    "portada": "",
+    "sitio": "Cámara con presión negativa y energía permanente",
+    "resumen": "Masa carnosa de origen desconocido que alberga una habitación aparentemente normal. Su existencia ya resulta inexplicable por fuera, pero el verdadero horror no se descubrió hasta que varias personas desaparecieron en su interior.",
+    "notaExtra": "",
+    "anexos": [
+      "assets/img/002/scp-002-1.png",
+      "assets/img/002/scp-002-2.png"
+    ]
+  },
+  {
+    "id": "SCP-003",
+    "nombre": "Placa Madre Biológica",
+    "clase": "Euclid",
+    "mejorValorado": false,
+    "youtubeId": "h-29vVooMNY",
+    "portada": "",
+    "sitio": "Cámara térmica constante",
+    "resumen": "Circuito de origen biológico encajado sobre una losa de piedra con runas indescifrables. Nadie sabe quién la construyó ni qué papel cumple exactamente la piedra, pero un solo fallo eléctrico reveló su verdadero peligro.",
+    "notaExtra": "",
+    "anexos": []
+  },
+  {
+    "id": "SCP-004",
+    "nombre": "Las 12 Llaves Oxidadas y la Puerta",
+    "clase": "Euclid",
+    "mejorValorado": false,
+    "youtubeId": "h_jwSpyjdlI",
+    "portada": "",
+    "sitio": "Sitio-62",
+    "resumen": "Antigua puerta de madera y doce llaves oxidadas descubiertas tras un extraño incidente en una fábrica abandonada. Solo algunas logran abrirla, pero lo que ocurre al intentarlo resulta igual de inexplicable que lo que esconde.",
+    "notaExtra": "",
+    "anexos": [
+      "assets/img/004/scp-004-01.png",
+      "assets/img/004/scp-004-02.png",
+      "assets/img/004/scp-004-03.png"
+    ]
+  },
+  {
+    "id": "SCP-005",
+    "nombre": "Llave Maestra",
+    "clase": "Seguro",
+    "mejorValorado": false,
+    "youtubeId": "UC2SpZTZVkg",
+    "portada": "",
+    "sitio": "Área de contención restringida bajo autorización",
+    "resumen": "Antigua llave de los años veinte y de origen desconocido. A simple vista parece un objeto corriente, pero su verdadera capacidad desafía cualquier medida de seguridad conocida.",
+    "notaExtra": "",
+    "anexos": [
+      "assets/img/005/scp-005-01.png",
+      "assets/img/005/scp-005-02.png"
+    ]
+  },
+  {
+    "id": "SCP-006",
+    "nombre": "Fuente de la Juventud",
+    "clase": "Seguro",
+    "mejorValorado": false,
+    "youtubeId": "6JzjWdU6k5c",
+    "portada": "",
+    "sitio": "Complejo encubierto a 60 km al oeste de Astracán",
+    "resumen": "Pequeño manantial oculto bajo una instalación industrial de fachada con acceso estrictamente restringido. El líquido que brota de su interior produce efectos regenerativos extraordinarios, aunque la Fundación controla en secreto quién puede acceder a él.",
+    "notaExtra": "",
+    "anexos": []
+  },
+  {
+    "id": "SCP-007",
+    "nombre": "Planeta Abdominal",
+    "clase": "Euclid",
+    "mejorValorado": false,
+    "youtubeId": "jofRZESI-O4",
+    "portada": "",
+    "sitio": "Habitación sellada (10×10 m) acondicionada como vivienda",
+    "resumen": "Sujeto humano aparentemente común cuyo abdomen alberga un planeta en miniatura con atmósfera, océanos y gravedad propia. Él mismo ignora cómo llegó a ese estado, pero las observaciones de su superficie revelaron señales aún más inquietantes.",
+    "notaExtra": "",
+    "anexos": []
+  },
+  {
+    "id": "SCP-008",
+    "nombre": "Plaga Zombi",
+    "clase": "Euclid",
+    "mejorValorado": false,
+    "youtubeId": "u4mnyQgQyQA",
+    "portada": "",
+    "sitio": "Sitio-G2 (cámara subterránea de bioseguridad Nivel 4)",
+    "resumen": "Prion infeccioso de origen desconocido capaz de provocar una mortalidad absoluta y alterar irreversiblemente las funciones neurológicas. Sus protocolos de contención prevén el sellado inmediato y la incineración ante el menor indicio de fuga.",
+    "notaExtra": "",
+    "anexos": []
+  },
+  {
+    "id": "SCP-009",
+    "nombre": "Hielo Rojo",
+    "clase": "Euclid",
+    "mejorValorado": false,
+    "youtubeId": "VISBQPNk5lw",
+    "portada": "",
+    "sitio": "Tanque sellado de aleación térmica por debajo de -100 °C",
+    "resumen": "Sustancia de color rojo intenso que desafía las leyes térmicas al solidificarse con el calor y licuarse a temperaturas extremas. Bastó un breve contacto con agua ordinaria para demostrar lo rápido que puede propagarse y transformar todo lo que toca.",
+    "notaExtra": "",
+    "anexos": []
+  },
+  {
+    "id": "SCP-010",
+    "nombre": "Collares de Control",
+    "clase": "Seguro",
+    "mejorValorado": false,
+    "youtubeId": "BnotR2i6nL8",
+    "portada": "",
+    "sitio": "Cajas cerradas bajo seguridad de Nivel 2",
+    "resumen": "Conjunto de seis collares numerados de hierro fundido vinculados a un mando a distancia rudimentario. Su funcionamiento permite someter por completo a quien los lleva, aunque las pruebas demostraron que su control va mucho más allá de los simples movimientos.",
+    "notaExtra": "",
+    "anexos": []
+  },
+  {
+    "id": "SCP-011",
+    "nombre": "Estatua Conmemorativa de la Guerra Civil Consciente",
+    "clase": "Seguro",
+    "mejorValorado": false,
+    "youtubeId": "dvqEwTPFH9c",
+    "portada": "",
+    "sitio": "Emplazamiento original en Woodstock, Vermont",
+    "resumen": "Monumento de piedra dedicado a la Guerra Civil que comenzó a moverse y abrir fuego contra las aves que se posaban sobre él. Aunque su conducta se ha vuelto más predecible con los años, sigue mostrando signos desconcertantes de conciencia propia.",
+    "notaExtra": "",
+    "anexos": []
+  },
+  {
+    "id": "SCP-012",
+    "nombre": "Una Mala Composición",
+    "clase": "Euclid",
+    "mejorValorado": false,
+    "youtubeId": "MoNaEakdyQM",
+    "portada": "",
+    "sitio": "Cámara a oscuras en caja forrada de hierro suspendida",
+    "resumen": "Partitura manuscrita recuperada de una tumba italiana cuyas notas parecen incompletas. Quien la observa siente una necesidad irrefrenable de terminarla a cualquier precio, aunque ninguno ha sobrevivido para lograrlo.",
+    "notaExtra": "",
+    "anexos": []
+  },
+  {
+    "id": "SCP-013",
+    "nombre": "Cigarrillos Dama Azul",
+    "clase": "Seguro",
+    "mejorValorado": false,
+    "youtubeId": "wZw3bDbLPdA",
+    "portada": "",
+    "sitio": "Bóveda de almacenamiento seguro en el Sitio-66",
+    "resumen": "Lote de 242 cigarrillos sin marca comercial inscritos a mano con tinta azul. Quienes inhalan su humo comienzan a experimentar una transformación inquietante en la percepción de su propia identidad, ligada a una mujer cuya existencia nunca pudo confirmarse.",
+    "notaExtra": "",
+    "anexos": []
+  },
+  {
+    "id": "SCP-014",
+    "nombre": "El Hombre de Hormigón",
+    "clase": "Seguro",
+    "mejorValorado": false,
+    "youtubeId": "ExOCiOvmcUM",
+    "portada": "",
+    "sitio": "Sitio-██ (silla fija orientada hacia una ventana)",
+    "resumen": "Hombre con apariencia convencional que permanece sentado en total inmovilidad desde hace décadas sin envejecer ni mostrar signos de deterioro. Afirma haber sido condenado a vivir eternamente, y su propia mente parece haber arrastrado a su cuerpo hacia ese destino.",
+    "notaExtra": "",
+    "anexos": []
+  },
+  {
+    "id": "SCP-015",
+    "nombre": "Tuberías de Pesadilla",
+    "clase": "Euclid",
+    "mejorValorado": false,
+    "youtubeId": "-SSbiWY3NOw",
+    "portada": "",
+    "sitio": "Almacén sellado en su ubicación original (sin herramientas cerca)",
+    "resumen": "Enorme maraña de tuberías y conductos que llena por completo un antiguo almacén y continúa creciendo sin explicación. No contiene solo agua o vapor, y reacciona de forma violenta ante cualquier intento de manipularla o estudiarla con herramientas.",
+    "notaExtra": "",
+    "anexos": []
+  },
+  {
+    "id": "SCP-016",
+    "nombre": "Micro-Organismo Inteligente",
+    "clase": "Keter",
+    "mejorValorado": false,
+    "youtubeId": "Tvq5K9cRaM4",
+    "portada": "",
+    "sitio": "Cámara sellada (5×5×5 m) bajo temperatura bajo cero",
+    "resumen": "Patógeno transmitido por la sangre recuperado en una mina remota tras un brote mortal. Aunque en un principio imita síntomas comunes, su verdadera naturaleza solo emerge cuando el huésped se enfrenta a una situación límite.",
+    "notaExtra": "",
+    "anexos": []
+  },
+  {
+    "id": "SCP-017",
+    "nombre": "Hombre-Sombra",
+    "clase": "Keter",
+    "mejorValorado": false,
+    "youtubeId": "fk_xJ9LGWzg",
+    "portada": "",
+    "sitio": "Jaula de vidrio acrílico suspendida con focos de arco en cada muro",
+    "resumen": "Figura humanoide pequeña envuelta en un sudario oscuro y sin rasgos visibles. Cualquier sombra que llegue a rozar su superficie desencadena una reacción instantánea de la que jamás ha quedado rastro alguno.",
+    "notaExtra": "",
+    "anexos": []
+  },
+  {
+    "id": "SCP-018",
+    "nombre": "La Superbola",
+    "clase": "Euclid",
+    "mejorValorado": false,
+    "youtubeId": "y4_iyWoLwAc",
+    "portada": "",
+    "sitio": "Caja metálica acolchada sumergida en tanque de polietileno",
+    "resumen": "Pelota de goma roja de aspecto infantil capaz de rebotar con una eficiencia imposible que multiplica su propia energía en cada impacto. Lo que parecía un juguete inofensivo se convirtió en un proyectil imparable en cuestión de segundos.",
+    "notaExtra": "",
+    "anexos": []
+  },
+  {
+    "id": "SCP-019",
+    "nombre": "Jarrón de los Monstruos",
+    "clase": "Keter",
+    "mejorValorado": false,
+    "youtubeId": "WCgM5Xb6QdI",
+    "portada": "",
+    "sitio": "Rejilla metálica en cámara sellada con incinerador incorporado",
+    "resumen": "Antigua vasija cerámica de origen clásico de cuyo interior surgen periódicamente pequeñas criaturas hostiles y desfiguradas. Aunque parecen frágiles por separado, su aparición constante y la imposibilidad de destruir el recipiente mantienen una alerta permanente.",
+    "notaExtra": "",
+    "anexos": []
+  },
+  {
+    "id": "SCP-020",
+    "nombre": "Moho Invisible",
+    "clase": "Keter",
+    "mejorValorado": false,
+    "youtubeId": "3AlRKuCE25c",
+    "portada": "",
+    "sitio": "Cámara hermética en Sitio de Investigación Biológica-12",
+    "resumen": "Organismo fúngico de propagación rápida capaz de alterar los sentidos humanos para volverse completamente indetectable a simple vista. Solo las cámaras de vigilancia revelan hasta qué punto ha invadido un entorno y manipulado a quienes viven en él.",
+    "notaExtra": "",
+    "anexos": []
+  },
+  {
+    "id": "SCP-021",
+    "nombre": "Dragón de Piel",
+    "clase": "Seguro",
+    "mejorValorado": false,
+    "youtubeId": "dUkSbmcpuak",
+    "portada": "",
+    "sitio": "Celda estándar ocupada por el huésped asignado",
+    "resumen": "Tatuaje de un dragón serpenteante que se desplaza libremente por la piel de un huésped humano como un organismo parásito. Puede transferirse a otra persona mediante contacto físico, aunque no todo cuerpo tolera su presencia.",
+    "notaExtra": "",
+    "anexos": []
+  },
+  {
+    "id": "SCP-022",
+    "nombre": "La Morgue",
+    "clase": "Euclid",
+    "mejorValorado": false,
+    "youtubeId": "SfC7F0otAXc",
+    "portada": "",
+    "sitio": "Sótano sellado de antiguo hospital bajo vigilancia armada",
+    "resumen": "Morgue subterránea abandonada en la que periódicamente reaparecen cadáveres humanos que despiertan e intentan escapar al exterior. Ninguno concuerda con registros de personas desaparecidas, y el origen de los cuerpos sigue siendo un misterio.",
+    "notaExtra": "",
+    "anexos": []
+  },
+  {
+    "id": "SCP-023",
+    "nombre": "Lobo Negro",
+    "clase": "Euclid",
+    "mejorValorado": false,
+    "youtubeId": "mctXzIEbLaA",
+    "portada": "",
+    "sitio": "Celda en intersección cerrada del Sitio-██ sin contacto visual",
+    "resumen": "Gran cánido de pelaje negro y ojos ardientes contenido en aislamiento estricto. Establecer contacto visual con la criatura sella una sentencia diferida que la Fundación todavía no ha encontrado manera de revertir.",
+    "notaExtra": "",
+    "anexos": []
+  },
+  {
+    "id": "SCP-024",
+    "nombre": "Juego de la Muerte",
+    "clase": "Euclid",
+    "mejorValorado": false,
+    "youtubeId": "zAkfq1DtVpI",
+    "portada": "",
+    "sitio": "Estudio de televisión abandonado bajo cierre perimetral",
+    "resumen": "Antiguo plató de televisión que alberga una pista de obstáculos con un presentador invisible. Quienes aceptan participar se ven arrastrados a una competición brutal cuyas reglas solo permiten salir con vida de una manera.",
+    "notaExtra": "",
+    "anexos": []
+  },
+  {
+    "id": "SCP-025",
+    "nombre": "Un Armario Muy Gastado",
+    "clase": "Seguro",
+    "mejorValorado": false,
+    "youtubeId": "l0KdnlUI7N0",
+    "portada": "",
+    "sitio": "Cámara cerrada bajo vigilancia de acceso restringido",
+    "resumen": "Ropero de madera repleto de prendas de distintas épocas, todas ellas desgastadas, rasgadas o deterioradas. Quien se viste con cualquiera de ellas no tarda en comprobar que cada desperfecto de la tela parece anticipar su propio destino.",
+    "notaExtra": "",
+    "anexos": []
+  },
+  {
+    "id": "SCP-026",
+    "nombre": "Retención después de la Escuela",
+    "clase": "Euclid",
+    "mejorValorado": false,
+    "youtubeId": "_p68Hmf7tag",
+    "portada": "",
+    "sitio": "Escuela pública clausurada bajo vigilancia continua",
+    "resumen": "Edificio escolar abandonado cuyos pasillos no coinciden con sus planos originales y cuyas paredes muestran inscripciones que aparecen y se borran solas. En sus aulas permanecen sujetos en un sueño profundo que nadie ha logrado interrumpir sin consecuencias.",
+    "notaExtra": "",
+    "anexos": []
+  },
+  {
+    "id": "SCP-027",
+    "nombre": "Dios de las Alimañas",
+    "clase": "Euclid",
+    "mejorValorado": false,
+    "youtubeId": "PU-CyJQ5VZc",
+    "portada": "",
+    "sitio": "Celda elevada de contención (5×5 m) con control de plagas",
+    "resumen": "Fenómeno anómalo que atrae de forma constante a roedores, insectos y otras alimañas hacia un único huésped humano. Lo más preocupante para la Fundación no es la plaga en sí, sino lo que sucede en el instante en que el portador muere.",
+    "notaExtra": "",
+    "anexos": []
+  },
+  {
+    "id": "SCP-028",
+    "nombre": "Conocimiento",
+    "clase": "Seguro",
+    "mejorValorado": false,
+    "youtubeId": "mv_b6e5GLgA",
+    "portada": "",
+    "sitio": "Antigua mina sellada bajo perímetro controlado",
+    "resumen": "Anomalía espacial invisible ubicada en un patio de almacenamiento abandonado que transmite conocimiento total y súbito sobre un tema aleatorio a quien entra en ella. Aunque a veces aporta datos triviales, la sobrecarga mental puede resultar devastadora.",
+    "notaExtra": "",
+    "anexos": []
+  },
+  {
+    "id": "SCP-029",
+    "nombre": "Hija de las Sombras",
+    "clase": "Keter",
+    "mejorValorado": false,
+    "youtubeId": "6HW0vUqvRQU",
+    "portada": "",
+    "sitio": "Sector de contención subterráneo iluminado permanentemente",
+    "resumen": "Joven humanoide con una pigmentación completamente negra y una fuerza desproporcionada que se vuelve aún más peligrosa en la oscuridad. Su sola presencia ejerce una influencia letal sobre los hombres que se acercan a ella.",
+    "notaExtra": "",
+    "anexos": []
+  },
+  {
+    "id": "SCP-030",
+    "nombre": "El Homúnculo",
+    "clase": "Seguro",
+    "mejorValorado": false,
+    "youtubeId": "NrYhOVsX-9A",
+    "portada": "",
+    "sitio": "Sitio-17 (celda humanoide con iluminación regulable)",
+    "resumen": "Ser humanoide artificial, lampiño y de piel grisácea hallado en un sarcófago enterrado en Londres. Posee amplios conocimientos de ciencia e historia antigua, aunque entra en letargo cada vez que queda privado de luz.",
+    "notaExtra": "",
+    "anexos": []
+  },
+  {
+    "id": "SCP-031",
+    "nombre": "¿Qué es el Amor?",
+    "clase": "Euclid",
+    "mejorValorado": false,
+    "youtubeId": "t8DMV1gFyJc",
+    "portada": "",
+    "sitio": "Sitio-77 (cámara estándar de contención humanoide)",
+    "resumen": "Organismo amorfo que adopta ante la mente de cualquier observador el aspecto y la voz de alguien a quien amó profundamente. A través de esa ilusión seduce y manipula a sus víctimas, ocultando una naturaleza mucho más perturbadora.",
+    "notaExtra": "",
+    "anexos": []
+  },
+  {
+    "id": "SCP-032",
+    "nombre": "La Esposa del Hermano",
+    "clase": "Euclid",
+    "mejorValorado": false,
+    "youtubeId": "pU2o-5RPEaM",
+    "portada": "",
+    "sitio": "Cámara estéril aislada de toda materia orgánica",
+    "resumen": "Construcción humanoide de apariencia femenina fabricada con materiales sintéticos cuyo mero entorno comienza a marchitarse y morir a su alrededor. Afirma haber sido creada con un propósito concreto que la vincula a seres fuera del alcance de la Fundación.",
+    "notaExtra": "",
+    "anexos": []
+  },
+  {
+    "id": "SCP-033",
+    "nombre": "El Número Extraviado",
+    "clase": "Euclid",
+    "mejorValorado": false,
+    "youtubeId": "WWwtUauEPuQ",
+    "portada": "",
+    "sitio": "Hoja de papel única en cámara de seguridad sin equipos electrónicos",
+    "resumen": "Número entero desconocido que se sitúa entre dos valores convencionales y que ningún sistema matemático humano debería poder concebir. Cualquier soporte no preparado en el que se transcriba comienza a corromperse y desintegrarse en cuestión de segundos.",
+    "notaExtra": "",
+    "anexos": []
+  },
+  {
+    "id": "SCP-034",
+    "nombre": "Cuchillo Ritual de Obsidiana",
+    "clase": "Seguro",
+    "mejorValorado": false,
+    "youtubeId": "U_UT_E4tzvM",
+    "portada": "",
+    "sitio": "Cámara de seguridad de Sitio-██ bajo acceso restringido",
+    "resumen": "Antigua hoja de obsidiana de origen precolombino que permite adoptar temporalmente la apariencia física exacta de otra persona tras obtener una pequeña muestra de su piel. Aunque el efecto parece controlado en principio, los riesgos de una transformación imperfecta resultan brutales.",
+    "notaExtra": "",
+    "anexos": []
+  },
+  {
+    "id": "SCP-035",
+    "nombre": "Máscara Posesiva",
+    "clase": "Keter",
+    "mejorValorado": false,
+    "youtubeId": "uiTYgLgOHa4",
+    "portada": "",
+    "sitio": "Vitrina hermética de vidrio (10 cm) en cámara revestida de acero",
+    "resumen": "Máscara teatral de porcelana blanca que alterna expresiones de comedia y tragedia mientras segrega un fluido negro altamente corrosivo. Su capacidad para doblegar la voluntad de cualquiera que permanezca cerca la convierte en uno de los objetos más manipuladores bajo custodia.",
+    "notaExtra": "",
+    "anexos": []
+  },
+  {
+    "id": "SCP-036",
+    "nombre": "La Peregrinación de la Reencarnación de los Yazidíes (Kiras Guhorîn)",
+    "clase": "Seguro",
+    "mejorValorado": false,
+    "youtubeId": "4Q3ZpMbm2gk",
+    "portada": "",
+    "sitio": "Aeropuerto regional del norte de Irak bajo supervisión anual",
+    "resumen": "Vuelo anual de origen desconocido que transporta a un grupo de peregrinos hacia un destino imposible de rastrear por radar o satélite. Al regresar días después, los viajeros traen consigo una anomalía silenciosa que la Fundación vigila sin interferir.",
+    "notaExtra": "",
+    "anexos": []
+  },
+  {
+    "id": "SCP-037",
+    "nombre": "Estrella Enana",
+    "clase": "Euclid",
+    "mejorValorado": false,
+    "youtubeId": "_K15yBXfhg4",
+    "portada": "",
+    "sitio": "Sitio-32 (cámara subterránea con contención magnética y refrigeración)",
+    "resumen": "Estrella en miniatura de apenas cinco centímetros de diámetro suspendida mediante campos magnéticos bajo tierra. Su evolución térmica e inestabilidad progresiva mantienen en vilo a los investigadores ante lo que podría ocurrir si alcanza su siguiente fase.",
+    "notaExtra": "",
+    "anexos": []
+  },
+  {
+    "id": "SCP-038",
+    "nombre": "El Árbol del Todo",
+    "clase": "Seguro",
+    "mejorValorado": false,
+    "youtubeId": "-dCyb1deotY",
+    "portada": "",
+    "sitio": "Recinto cerrado con riego automatizado y control de acceso",
+    "resumen": "Árbol de apariencia común capaz de clonar en cuestión de minutos casi cualquier objeto o ser vivo que entre en contacto con su corteza. A pesar de su utilidad aparente, la Fundación prohibió estrictamente replicar seres humanos tras comprobar qué les ocurre con el tiempo.",
+    "notaExtra": "",
+    "anexos": []
+  },
+  {
+    "id": "SCP-039",
+    "nombre": "Cerebro de mono",
+    "clase": "Euclid",
+    "mejorValorado": false,
+    "youtubeId": "Z2hSc95ku04",
+    "portada": "",
+    "sitio": "Sitio-77 (recinto de observación de fauna silvestre)",
+    "resumen": "Grupo de primates narigudos anatómicamente alterados, carentes de ojos y boca, que demuestran una inteligencia mecánica muy superior a la de su especie. Lo que más desconcierta a la Fundación es cómo sobreviven y quién pudo haberlos modificado así.",
+    "notaExtra": "",
+    "anexos": []
+  },
+  {
+    "id": "SCP-049",
+    "nombre": "Médico de la Peste",
+    "clase": "Euclid",
+    "mejorValorado": true,
+    "youtubeId": "kvCRBdVlJ1Q",
+    "portada": "",
+    "sitio": "Celda de contención estricta sin contacto humano",
+    "resumen": "Entidad humanoide de aspecto medieval y trato sorprendentemente educado. Afirma buscar la cura para una plaga invisible que nadie más comprende, aunque sus métodos dejan tras de sí algo mucho peor que la muerte.",
+    "notaExtra": "",
+    "anexos": [
+      "assets/img/049/scp-049-1.png",
+      "assets/img/049/scp-049-2.png",
+      "assets/img/049/scp-049-3.png"
+    ]
+  },
+  {
+    "id": "SCP-087",
+    "nombre": "Las Escaleras",
+    "clase": "Euclid",
+    "mejorValorado": true,
+    "youtubeId": "ztmMB8EstJ4",
+    "portada": "",
+    "sitio": "Campus de ██████████",
+    "resumen": "Escalera sin iluminación cuyo final nadie ha logrado alcanzar. Quienes han intentado explorarla descubrieron pronto que la oscuridad está lejos de ser lo más inquietante que esconde.",
+    "notaExtra": "",
+    "anexos": []
+  },
+  {
     "id": "SCP-096",
     "nombre": "El \"Chico Tímido\"",
     "clase": "Euclid",
@@ -9,7 +503,11 @@
     "sitio": "Cubo de acero hermético (5×5×5 m)",
     "resumen": "Entidad humanoide aislada en una celda sin cámaras. Lo que ocurre cuando alguien llega a ver su rostro, incluso por accidente, desató uno de los incidentes más oscuros de la Fundación.",
     "notaExtra": "",
-    "anexos": []
+    "anexos": [
+      "assets/img/096/scp-096-1.jpeg",
+      "assets/img/096/scp-096-2.png",
+      "assets/img/096/scp-096-3.png"
+    ]
   },
   {
     "id": "SCP-173",
@@ -18,10 +516,14 @@
     "mejorValorado": true,
     "youtubeId": "ZBw2eIUNPTk",
     "portada": "",
-    "sitio": "Sitio-19 (traslado en 1993)",
-    "resumen": "Escultura de hormigón, acero y pintura en spray completamente inmóvil mientras se mantiene contacto visual directo. Basta un parpadeo para que ataque al instante.",
+    "sitio": "Sitio-19 (trasladado en 1993)",
+    "resumen": "Figura de hormigón y acero de origen desconocido. Permanece inmóvil bajo observación directa, pero nadie comprende aún cómo se vuelve tan letal en cuanto alguien aparta la mirada.",
     "notaExtra": "",
-    "anexos": []
+    "anexos": [
+      "assets/img/173/scp-173-1.png",
+      "assets/img/173/scp-173-2.png",
+      "assets/img/173/scp-173-3.png"
+    ]
   },
   {
     "id": "SCP-682",
@@ -34,9 +536,9 @@
     "resumen": "Entidad reptiliana contenida en una cámara inundada de ácido. Su inteligencia y su odio hacia toda forma de vida inquietan a la Fundación casi tanto como lo que ocurre cuando intentan matarla.",
     "notaExtra": "",
     "anexos": [
-      "assets/img/scp-682-1.jpg",
-      "assets/img/scp-682-2.jpg",
-      "assets/img/scp-682-3.jpg"
+      "assets/img/682/scp-682-1.jpg",
+      "assets/img/682/scp-682-2.jpg",
+      "assets/img/682/scp-682-3.jpg"
     ]
   }
 ]

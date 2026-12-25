@@ -1,3 +1,6 @@
+// Opcional: pega aquí rutas manuales de tus mejores capturas (ej. 'assets/img/682/scp-682-1.jpg')
+const HERO_IMAGENES = [];
+
 const estado = {
   expedientes: [],
   busqueda: '',
@@ -11,6 +14,7 @@ const dom = {
   contador: document.getElementById('contador-expedientes'),
   logoInicio: document.getElementById('logo-inicio'),
   heroPortada: document.getElementById('hero-portada'),
+  heroCollage: document.getElementById('hero-collage'),
   vistaCatalogo: document.getElementById('vista-catalogo'),
   vistaExpediente: document.getElementById('vista-expediente'),
   buscador: document.getElementById('buscador'),
@@ -47,6 +51,7 @@ async function cargarExpedientes() {
     if (!respuesta.ok) throw new Error('Error al cargar la base de datos.');
     estado.expedientes = await respuesta.json();
     dom.contador.textContent = String(estado.expedientes.length).padStart(2, '0');
+    pintarCollageHero(estado.expedientes);
     pintarCatalogo();
     sincronizarRuta();
   } catch (error) {
@@ -55,6 +60,63 @@ async function cargarExpedientes() {
     dom.estadoVacio.querySelector('.estado-vacio-codigo').textContent = 'ERROR DE CONEXIÓN CON EL ARCHIVO';
     dom.estadoVacio.querySelector('.estado-vacio-texto').textContent = 'Abre la aplicación desde un servidor local para leer data/scps.json.';
   }
+}
+
+function pintarCollageHero(expedientes) {
+  dom.heroCollage.innerHTML = '';
+
+  const intercalar = (grupo) => {
+    const listas = grupo
+      .map((scp) => (Array.isArray(scp.anexos) ? scp.anexos.filter(Boolean) : []))
+      .filter((lista) => lista.length > 0);
+    if (listas.length === 0) return [];
+    const salida = [];
+    const maxRondas = Math.max(...listas.map((l) => l.length));
+    for (let r = 0; r < maxRondas; r++) {
+      listas.forEach((l) => { if (l[r]) salida.push(l[r]); });
+    }
+    return salida;
+  };
+
+  let rutas = HERO_IMAGENES.filter(Boolean);
+  if (rutas.length === 0) {
+    rutas = intercalar(expedientes.filter((scp) => scp.mejorValorado === true));
+    if (rutas.length < 8) {
+      rutas = rutas.concat(intercalar(expedientes.filter((scp) => scp.mejorValorado !== true)));
+    }
+  }
+
+  if (rutas.length === 0) return;
+
+  const filas = [
+    rutas.filter((_, i) => i % 2 === 0),
+    rutas.filter((_, i) => i % 2 === 1)
+  ];
+  if (filas[1].length === 0) filas[1] = [...filas[0]];
+
+  const fragmento = document.createDocumentFragment();
+  filas.forEach((base) => {
+    const fila = document.createElement('div');
+    fila.className = 'hero-row';
+    const pista = document.createElement('div');
+    pista.className = 'hero-track';
+
+    const cantidadBase = Math.max(8, base.length);
+    const secuencia = Array.from({ length: cantidadBase }, (_, i) => base[i % base.length]);
+    [...secuencia, ...secuencia].forEach((src) => {
+      const img = document.createElement('img');
+      img.src = src;
+      img.alt = '';
+      img.loading = 'eager';
+      img.decoding = 'async';
+      pista.appendChild(img);
+    });
+
+    fila.appendChild(pista);
+    fragmento.appendChild(fila);
+  });
+
+  dom.heroCollage.appendChild(fragmento);
 }
 
 function iniciarEventos() {
@@ -161,7 +223,7 @@ function pintarCatalogo() {
     tarjeta.href = `#${scp.id}`;
     tarjeta.innerHTML = `
       <div class="scp-thumb-wrap">
-        <img class="scp-thumb" src="${portada}" alt="Portada de ${scp.id} - ${scp.nombre}" loading="lazy">
+        <img class="scp-thumb" alt="Portada de ${scp.id} - ${scp.nombre}" loading="lazy">
       </div>
       <div class="scp-card-body">
         <div class="scp-card-meta">
@@ -172,12 +234,21 @@ function pintarCatalogo() {
       </div>
     `;
 
+    const img = tarjeta.querySelector('.scp-thumb');
     if (usaYoutube) {
-      const img = tarjeta.querySelector('.scp-thumb');
-      img.addEventListener('error', () => {
+      const usarFallback = () => {
+        if (img.dataset.fallbackAplicado) return;
+        img.dataset.fallbackAplicado = '1';
+        img.onerror = null;
+        img.onload = null;
         img.src = `https://img.youtube.com/vi/${scp.youtubeId}/hqdefault.jpg`;
-      }, { once: true });
+      };
+      img.onerror = usarFallback;
+      img.onload = () => {
+        if (img.naturalWidth <= 120) usarFallback();
+      };
     }
+    img.src = portada;
 
     fragmento.appendChild(tarjeta);
   });
@@ -196,8 +267,6 @@ function abrirExpediente(id, actualizarHash = true) {
 
   const claseSlug = scp.clase.toLowerCase();
   dom.expedienteRuta.textContent = `ARCHIVO ${scp.id}`;
-  dom.videoIframe.src = `https://www.youtube.com/embed/${scp.youtubeId}?rel=0`;
-  dom.videoIframe.title = `Expediente ${scp.id}: ${scp.nombre}`;
 
   dom.fichaCodigo.textContent = scp.id;
   dom.fichaClase.textContent = scp.clase;
@@ -214,6 +283,9 @@ function abrirExpediente(id, actualizarHash = true) {
   dom.heroPortada.classList.add('oculto');
   dom.vistaCatalogo.classList.add('oculto');
   dom.vistaExpediente.classList.remove('oculto');
+
+  dom.videoIframe.title = `Expediente ${scp.id}: ${scp.nombre}`;
+  dom.videoIframe.src = `https://www.youtube.com/embed/${scp.youtubeId}?rel=0`;
   window.scrollTo({ top: 0, behavior: 'instant' });
 }
 

@@ -1,14 +1,18 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>SCP: Archivos Clasificados</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
+
 <body>
   <header class="topbar">
     <div class="topbar-inner">
@@ -16,27 +20,16 @@
         <span class="brand-title">SCP: Archivos Clasificados</span>
       </a>
 
-      <div class="topbar-actions">
-        <a
-          href="https://www.youtube.com/@SCPArchivosClasificados"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="topbar-link"
-        >
-          <span>Canal de YouTube</span>
-          <span aria-hidden="true">&#8599;</span>
-        </a>
-        <div class="topbar-meta">
-          <span class="counter-label">EXPEDIENTES</span>
-          <span id="contador-expedientes" class="counter-value">00</span>
-        </div>
+      <div class="topbar-meta">
+        <span class="counter-label">EXPEDIENTES</span>
+        <span id="contador-expedientes" class="counter-value">00</span>
       </div>
     </div>
   </header>
 
   <!-- HERO DE PORTADA (solo visible en vista Catálogo) -->
   <section id="hero-portada" class="hero" aria-labelledby="hero-titulo">
-    <div class="hero-grid-bg" aria-hidden="true"></div>
+    <div id="hero-collage" class="hero-collage" aria-hidden="true"></div>
     <div class="hero-inner">
       <h1 id="hero-titulo" class="hero-titulo">SCP: Archivos Clasificados</h1>
       <p class="hero-subtitulo">
@@ -44,19 +37,19 @@
       </p>
       <div class="hero-acciones">
         <button type="button" class="btn-aleatorio" data-accion="aleatorio">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <path d="M16 3H21V8M4 20L21 3M21 16V21H16M15 15L21 21M4 4L9 9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M16 3H21V8M4 20L21 3M21 16V21H16M15 15L21 21M4 4L9 9" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" />
           </svg>
           <span>Expediente aleatorio</span>
         </button>
-        <a
-          href="https://www.youtube.com/@SCPArchivosClasificados"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="btn-secundario"
-        >
+        <a href="https://www.youtube.com/@SCPArchivosClasificados" target="_blank" rel="noopener noreferrer"
+          class="btn-secundario">
+          <svg class="icon-youtube" width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+          </svg>
           <span>Canal de YouTube</span>
-          <span aria-hidden="true">&#8599;</span>
         </a>
       </div>
     </div>
@@ -68,29 +61,22 @@
       <div class="catalogo-controles">
         <div class="search-shell">
           <label for="buscador" class="search-prompt" aria-hidden="true">&gt;</label>
-          <input
-            type="search"
-            id="buscador"
-            class="search-input"
-            placeholder="buscar expediente por código o nombre..."
-            autocomplete="off"
-            spellcheck="false"
-            aria-label="Buscar expediente por código o nombre"
-          >
+          <input type="search" id="buscador" class="search-input" placeholder="buscar expediente por código o nombre..."
+            autocomplete="off" spellcheck="false" aria-label="Buscar expediente por código o nombre">
         </div>
 
         <div class="toolbar-row">
           <div class="filtros-grupos">
             <div class="filtros-clase" role="group" aria-label="Filtrar por Clase de Objeto">
-              <button type="button" class="filtro-btn activo" data-clase="Todos">Todos</button>
+              <button type="button" class="filtro-btn activo" data-clase="Todos">TODOS</button>
               <button type="button" class="filtro-btn" data-clase="Seguro">
-                <span class="clase-dot clase-seguro" aria-hidden="true"></span>Seguro
+                <span class="clase-dot clase-seguro" aria-hidden="true"></span>SEGURO
               </button>
               <button type="button" class="filtro-btn" data-clase="Euclid">
-                <span class="clase-dot clase-euclid" aria-hidden="true"></span>Euclid
+                <span class="clase-dot clase-euclid" aria-hidden="true"></span>EUCLID
               </button>
               <button type="button" class="filtro-btn" data-clase="Keter">
-                <span class="clase-dot clase-keter" aria-hidden="true"></span>Keter
+                <span class="clase-dot clase-keter" aria-hidden="true"></span>KETER
               </button>
             </div>
 
@@ -102,13 +88,6 @@
               <button type="button" class="filtro-extra-btn" data-extra="MEJOR VALORADOS">MEJOR VALORADOS</button>
             </div>
           </div>
-
-          <button type="button" id="btn-aleatorio" class="btn-aleatorio" data-accion="aleatorio">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path d="M16 3H21V8M4 20L21 3M21 16V21H16M15 15L21 21M4 4L9 9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-            <span>Expediente aleatorio</span>
-          </button>
         </div>
       </div>
 
@@ -118,6 +97,39 @@
         <p class="estado-vacio-codigo">SIN REGISTROS COINCIDENTES</p>
         <p class="estado-vacio-texto">Ajusta la consulta o cambia los filtros activos.</p>
       </div>
+
+      <section id="equipo" class="seccion-equipo" aria-labelledby="titulo-equipo">
+        <header class="equipo-cabecera">
+          <h2 id="titulo-equipo" class="equipo-titulo">Equipo</h2>
+          <p class="equipo-subtitulo">Personas detrás de SCP: Archivos Clasificados.</p>
+        </header>
+
+        <div class="equipo-grid">
+          <article class="equipo-card">
+            <div class="equipo-avatar" aria-hidden="true">FR</div>
+            <div class="equipo-info">
+              <h3 class="equipo-nombre">Fran</h3>
+              <p class="equipo-rol">Fundador · Producción y desarrollo</p>
+            </div>
+          </article>
+
+          <article class="equipo-card">
+            <div class="equipo-avatar" aria-hidden="true">LA</div>
+            <div class="equipo-info">
+              <h3 class="equipo-nombre">Laura</h3>
+              <p class="equipo-rol">Edición y montaje</p>
+            </div>
+          </article>
+
+          <article class="equipo-card miembro-inactivo">
+            <div class="equipo-avatar" aria-hidden="true">ED</div>
+            <div class="equipo-info">
+              <h3 class="equipo-nombre">Edgar</h3>
+              <p class="equipo-rol">Cofundador · Antiguo miembro</p>
+            </div>
+          </article>
+        </div>
+      </section>
     </section>
 
     <!-- VISTA EXPEDIENTE -->
@@ -133,13 +145,9 @@
       <div class="expediente-superior">
         <div class="video-panel">
           <div class="video-wrapper">
-            <iframe
-              id="expediente-video"
-              src=""
-              title="Vídeo del expediente SCP"
+            <iframe id="expediente-video" src="" title="Vídeo del expediente SCP"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              allowfullscreen
-            ></iframe>
+              allowfullscreen></iframe>
           </div>
         </div>
 
@@ -164,13 +172,7 @@
           </div>
 
           <div class="ficha-acciones">
-            <a
-              id="ficha-youtube"
-              href="#"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn-youtube"
-            >
+            <a id="ficha-youtube" href="#" target="_blank" rel="noopener noreferrer" class="btn-youtube">
               <span>Ver en YouTube</span>
               <span aria-hidden="true">&#8599;</span>
             </a>
@@ -191,12 +193,25 @@
     </section>
   </main>
 
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <p class="footer-licencia">
+        El contenido relacionado con la Fundación SCP, incluidos sus expedientes y conceptos, está licenciado bajo Creative Commons Attribution-ShareAlike 3.0 (<a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>) y deriva de la <a href="https://scp-wiki.wikidot.com/" target="_blank" rel="noopener noreferrer">SCP Wiki</a>. Este sitio y su contenido derivado se publican bajo la misma licencia <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>.
+      </p>
+      <p class="footer-nota">
+        SCP: Archivos Clasificados · Proyecto audiovisual independiente no afiliado oficialmente a la Fundación SCP.
+      </p>
+    </div>
+  </footer>
+
   <!-- LIGHTBOX -->
   <div id="lightbox" class="lightbox oculto" role="dialog" aria-modal="true" aria-labelledby="lightbox-pie">
     <div class="lightbox-contenedor">
       <button type="button" id="lightbox-cerrar" class="lightbox-cerrar" aria-label="Cerrar visor">&times;</button>
-      <button type="button" id="lightbox-prev" class="lightbox-nav lightbox-prev oculto" aria-label="Imagen anterior">&#8249;</button>
-      <button type="button" id="lightbox-next" class="lightbox-nav lightbox-next oculto" aria-label="Imagen siguiente">&#8250;</button>
+      <button type="button" id="lightbox-prev" class="lightbox-nav lightbox-prev oculto"
+        aria-label="Imagen anterior">&#8249;</button>
+      <button type="button" id="lightbox-next" class="lightbox-nav lightbox-next oculto"
+        aria-label="Imagen siguiente">&#8250;</button>
       <figure class="lightbox-figura">
         <img id="lightbox-img" src="" alt="">
         <figcaption id="lightbox-pie" class="lightbox-pie"></figcaption>
@@ -206,4 +221,5 @@
 
   <script src="js/app.js"></script>
 </body>
+
 </html>
