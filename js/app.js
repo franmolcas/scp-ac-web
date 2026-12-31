@@ -1,3 +1,7 @@
+// true = solo los de mejorValorado, false = todos los SCP
+const HERO_SOLO_ESPECIALES = true;
+// Tope de imágenes por carga para mantener constante el rendimiento y la velocidad
+const HERO_MAX_IMAGENES = 18;
 // Opcional: pega aquí rutas manuales de tus mejores capturas (ej. 'assets/img/682/scp-682-1.jpg')
 const HERO_IMAGENES = [];
 
@@ -65,28 +69,22 @@ async function cargarExpedientes() {
 function pintarCollageHero(expedientes) {
   dom.heroCollage.innerHTML = '';
 
-  const intercalar = (grupo) => {
-    const listas = grupo
-      .map((scp) => (Array.isArray(scp.anexos) ? scp.anexos.filter(Boolean) : []))
-      .filter((lista) => lista.length > 0);
-    if (listas.length === 0) return [];
-    const salida = [];
-    const maxRondas = Math.max(...listas.map((l) => l.length));
-    for (let r = 0; r < maxRondas; r++) {
-      listas.forEach((l) => { if (l[r]) salida.push(l[r]); });
-    }
-    return salida;
-  };
-
   let rutas = HERO_IMAGENES.filter(Boolean);
   if (rutas.length === 0) {
-    rutas = intercalar(expedientes.filter((scp) => scp.mejorValorado === true));
-    if (rutas.length < 8) {
-      rutas = rutas.concat(intercalar(expedientes.filter((scp) => scp.mejorValorado !== true)));
-    }
+    const origen = HERO_SOLO_ESPECIALES
+      ? expedientes.filter((scp) => scp.mejorValorado === true)
+      : expedientes;
+
+    rutas = origen.flatMap((scp) => (Array.isArray(scp.anexos) ? scp.anexos.filter(Boolean) : []));
   }
 
   if (rutas.length === 0) return;
+
+  for (let i = rutas.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [rutas[i], rutas[j]] = [rutas[j], rutas[i]];
+  }
+  rutas = rutas.slice(0, HERO_MAX_IMAGENES);
 
   const filas = [
     rutas.filter((_, i) => i % 2 === 0),

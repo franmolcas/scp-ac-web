@@ -64,10 +64,13 @@
     "mejorValorado": false,
     "youtubeId": "6JzjWdU6k5c",
     "portada": "",
-    "sitio": "Complejo encubierto a 60 km al oeste de Astracán",
-    "resumen": "Pequeño manantial oculto bajo una instalación industrial de fachada con acceso estrictamente restringido. El líquido que brota de su interior produce efectos regenerativos extraordinarios, aunque la Fundación controla en secreto quién puede acceder a él.",
+    "sitio": "Recinto oculto a 60 km al oeste de Astracán",
+    "resumen": "Pequeño manantial de origen desconocido que no parece ocultar ningún peligro. A diferencia de otras anomalías, no destruye ni ataca, pero su verdadero efecto explica por qué solo los más altos cargos conocen su verdadera naturaleza.",
     "notaExtra": "",
-    "anexos": []
+    "anexos": [
+      "assets/img/006/scp-006-01.png",
+      "assets/img/006/scp-006-02.png"
+    ]
   },
   {
     "id": "SCP-007",
@@ -76,10 +79,12 @@
     "mejorValorado": false,
     "youtubeId": "jofRZESI-O4",
     "portada": "",
-    "sitio": "Habitación sellada (10×10 m) acondicionada como vivienda",
-    "resumen": "Sujeto humano aparentemente común cuyo abdomen alberga un planeta en miniatura con atmósfera, océanos y gravedad propia. Él mismo ignora cómo llegó a ese estado, pero las observaciones de su superficie revelaron señales aún más inquietantes.",
+    "sitio": "Habitación sellada acondicionada como vivienda",
+    "resumen": "Individuo sin registros de identidad que sobrevive con normalidad pese a tener un pequeño planeta rotando en su abdomen. Su propia existencia resulta inexplicable, aunque el verdadero misterio se esconde en ese diminuto mundo.",
     "notaExtra": "",
-    "anexos": []
+    "anexos": [
+      "assets/img/007/scp-007-01.png"
+    ]
   },
   {
     "id": "SCP-008",
@@ -88,10 +93,14 @@
     "mejorValorado": false,
     "youtubeId": "u4mnyQgQyQA",
     "portada": "",
-    "sitio": "Sitio-G2 (cámara subterránea de bioseguridad Nivel 4)",
-    "resumen": "Prion infeccioso de origen desconocido capaz de provocar una mortalidad absoluta y alterar irreversiblemente las funciones neurológicas. Sus protocolos de contención prevén el sellado inmediato y la incineración ante el menor indicio de fuga.",
+    "sitio": "Sitio-G2",
+    "resumen": "Agente biológico de origen desconocido que la Fundación prohíbe incluso estudiar. Empieza como una infección aparentemente común, pero basta conocer su fase final para entender por qué cualquier brote exige arrasar la zona.",
     "notaExtra": "",
-    "anexos": []
+    "anexos": [
+      "assets/img/008/scp-008-01.png",
+      "assets/img/008/scp-008-02.png",
+      "assets/img/008/scp-008-03.png"
+    ]
   },
   {
     "id": "SCP-009",
@@ -100,10 +109,14 @@
     "mejorValorado": false,
     "youtubeId": "VISBQPNk5lw",
     "portada": "",
-    "sitio": "Tanque sellado de aleación térmica por debajo de -100 °C",
-    "resumen": "Sustancia de color rojo intenso que desafía las leyes térmicas al solidificarse con el calor y licuarse a temperaturas extremas. Bastó un breve contacto con agua ordinaria para demostrar lo rápido que puede propagarse y transformar todo lo que toca.",
+    "sitio": "Tanque de aleación térmica",
+    "resumen": "Extraño hielo rojo hallado en Alaska junto a los restos de una tripulación desaparecida. Al principio parecía simple agua teñida, hasta que descubrieron qué ocurre en cuanto sube la temperatura.",
     "notaExtra": "",
-    "anexos": []
+    "anexos": [
+      "assets/img/009/scp-009-01.png",
+      "assets/img/009/scp-009-02.png",
+      "assets/img/009/scp-009-03.png"
+    ]
   },
   {
     "id": "SCP-010",
@@ -112,10 +125,13 @@
     "mejorValorado": false,
     "youtubeId": "BnotR2i6nL8",
     "portada": "",
-    "sitio": "Cajas cerradas bajo seguridad de Nivel 2",
-    "resumen": "Conjunto de seis collares numerados de hierro fundido vinculados a un mando a distancia rudimentario. Su funcionamiento permite someter por completo a quien los lleva, aunque las pruebas demostraron que su control va mucho más allá de los simples movimientos.",
+    "sitio": "Cajas cerradas bajo seguridad",
+    "resumen": "Seis collares de hierro y un viejo mando a distancia hallados en un sótano tras varias desapariciones. A simple vista parecen chatarra antigua, pero nadie entiende cómo logran someter el cuerpo humano hasta extremos tan inquietantes. ",
     "notaExtra": "",
-    "anexos": []
+    "anexos": [
+      "assets/img/010/scp-010-02.png",
+      "assets/img/010/scp-010-03.png"
+    ]
   },
   {
     "id": "SCP-011",
@@ -124,10 +140,13 @@
     "mejorValorado": false,
     "youtubeId": "dvqEwTPFH9c",
     "portada": "",
-    "sitio": "Emplazamiento original en Woodstock, Vermont",
-    "resumen": "Monumento de piedra dedicado a la Guerra Civil que comenzó a moverse y abrir fuego contra las aves que se posaban sobre él. Aunque su conducta se ha vuelto más predecible con los años, sigue mostrando signos desconcertantes de conciencia propia.",
+    "sitio": "Woodstock, Vermont",
+    "resumen": "Monumento de granito a un soldado de la Guerra Civil situado en un tranquilo pueblo estadounidense. Durante décadas pareció una estatua cualquiera, aunque con los años ha desarrollado reacciones y gestos casi humanos.",
     "notaExtra": "",
-    "anexos": []
+    "anexos": [
+      "assets/img/011/scp-011-01.png",
+      "assets/img/011/scp-011-02.png"
+    ]
   },
   {
     "id": "SCP-012",
@@ -136,10 +155,13 @@
     "mejorValorado": false,
     "youtubeId": "MoNaEakdyQM",
     "portada": "",
-    "sitio": "Cámara a oscuras en caja forrada de hierro suspendida",
-    "resumen": "Partitura manuscrita recuperada de una tumba italiana cuyas notas parecen incompletas. Quien la observa siente una necesidad irrefrenable de terminarla a cualquier precio, aunque ninguno ha sobrevivido para lograrlo.",
+    "sitio": "Caja de hierro reforzado",
+    "resumen": "Fragmento de una partitura manuscrita hallada en unas ruinas en Italia. Nadie logra resistirse al impulso de terminarla al verla, aunque quienes lo intentan descubren demasiado tarde por qué nadie lo ha logrado.",
     "notaExtra": "",
-    "anexos": []
+    "anexos": [
+      "assets/img/012/scp-012-01.png",
+      "assets/img/012/scp-012-02.png"
+    ]
   },
   {
     "id": "SCP-013",
@@ -148,10 +170,14 @@
     "mejorValorado": false,
     "youtubeId": "wZw3bDbLPdA",
     "portada": "",
-    "sitio": "Bóveda de almacenamiento seguro en el Sitio-66",
-    "resumen": "Lote de 242 cigarrillos sin marca comercial inscritos a mano con tinta azul. Quienes inhalan su humo comienzan a experimentar una transformación inquietante en la percepción de su propia identidad, ligada a una mujer cuya existencia nunca pudo confirmarse.",
+    "sitio": "Sitio-66",
+    "resumen": "Lote de 242 cigarrillos marcados a mano como «Blue Lady», hallados en el apartamento de un hombre fallecido. Al analizarlos parecen completamente normales, pero basta fumar uno para empezar a entender qué ocurrió realmente allí dentro.",
     "notaExtra": "",
-    "anexos": []
+    "anexos": [
+      "assets/img/013/scp-013-01.png",
+      "assets/img/013/scp-013-02.png",
+      "assets/img/013/scp-013-03.png"
+    ]
   },
   {
     "id": "SCP-014",
@@ -160,10 +186,13 @@
     "mejorValorado": false,
     "youtubeId": "ExOCiOvmcUM",
     "portada": "",
-    "sitio": "Sitio-██ (silla fija orientada hacia una ventana)",
-    "resumen": "Hombre con apariencia convencional que permanece sentado en total inmovilidad desde hace décadas sin envejecer ni mostrar signos de deterioro. Afirma haber sido condenado a vivir eternamente, y su propia mente parece haber arrastrado a su cuerpo hacia ese destino.",
+    "sitio": "Sitio-██",
+    "resumen": "Hombre de aspecto normal que lleva décadas sentado sin moverse, sin envejecer ni deteriorarse. Afirma estar condenado a la eternidad, y todo indica que su propia mente acabó arrastrando a su cuerpo con ella.",
     "notaExtra": "",
-    "anexos": []
+    "anexos": [
+      "assets/img/014/scp-014-01.png",
+      "assets/img/014/scp-014-02.png"
+    ]
   },
   {
     "id": "SCP-015",
@@ -172,8 +201,8 @@
     "mejorValorado": false,
     "youtubeId": "-SSbiWY3NOw",
     "portada": "",
-    "sitio": "Almacén sellado en su ubicación original (sin herramientas cerca)",
-    "resumen": "Enorme maraña de tuberías y conductos que llena por completo un antiguo almacén y continúa creciendo sin explicación. No contiene solo agua o vapor, y reacciona de forma violenta ante cualquier intento de manipularla o estudiarla con herramientas.",
+    "sitio": "Zona precintada en su emplazamiento original",
+    "resumen": "Enorme maraña de tuberías que llena por completo un antiguo almacén y no deja de crecer sin explicación. Nadie sabe del todo qué circula por su interior, pero reacciona con violencia ante cualquier intento de manipularlas. ",
     "notaExtra": "",
     "anexos": []
   },
@@ -184,10 +213,14 @@
     "mejorValorado": false,
     "youtubeId": "Tvq5K9cRaM4",
     "portada": "",
-    "sitio": "Cámara sellada (5×5×5 m) bajo temperatura bajo cero",
-    "resumen": "Patógeno transmitido por la sangre recuperado en una mina remota tras un brote mortal. Aunque en un principio imita síntomas comunes, su verdadera naturaleza solo emerge cuando el huésped se enfrenta a una situación límite.",
+    "sitio": "Cámara en temperatura bajo cero",
+    "resumen": "Patógeno transmitido por la sangre hallado en una mina remota tras un brote mortal. Al principio parece una infección común, pero su verdadera naturaleza solo despierta cuando el infectado se enfrenta a una situación límite.",
     "notaExtra": "",
-    "anexos": []
+    "anexos": [
+      "assets/img/016/scp-016-01.png",
+      "assets/img/016/scp-016-02.png",
+      "assets/img/016/scp-016-03.png"
+    ]
   },
   {
     "id": "SCP-017",
@@ -196,10 +229,13 @@
     "mejorValorado": false,
     "youtubeId": "fk_xJ9LGWzg",
     "portada": "",
-    "sitio": "Jaula de vidrio acrílico suspendida con focos de arco en cada muro",
-    "resumen": "Figura humanoide pequeña envuelta en un sudario oscuro y sin rasgos visibles. Cualquier sombra que llegue a rozar su superficie desencadena una reacción instantánea de la que jamás ha quedado rastro alguno.",
+    "sitio": "Jaula de vidrio acrílico",
+    "resumen": "Pequeña figura humanoide envuelta en un velo de humo oscuro y sin rasgos visibles. Permanece aislada bajo potentes focos desde todos los ángulos, pues un solo fallo en la iluminación basta para desencadenar una reacción inmediata e irreversible.",
     "notaExtra": "",
-    "anexos": []
+    "anexos": [
+      "assets/img/017/scp-017-01.png",
+      "assets/img/017/scp-017-02.png"
+    ]
   },
   {
     "id": "SCP-018",
@@ -208,8 +244,8 @@
     "mejorValorado": false,
     "youtubeId": "y4_iyWoLwAc",
     "portada": "",
-    "sitio": "Caja metálica acolchada sumergida en tanque de polietileno",
-    "resumen": "Pelota de goma roja de aspecto infantil capaz de rebotar con una eficiencia imposible que multiplica su propia energía en cada impacto. Lo que parecía un juguete inofensivo se convirtió en un proyectil imparable en cuestión de segundos.",
+    "sitio": "Caja metálica sumergida en tanque de polietileno",
+    "resumen": "Pelota de goma roja idéntica a un juguete común que la Fundación mantiene sellada y sumergida bajo el agua. Parece completamente inofensiva, pero basta dejarla caer una sola vez para desatar el caos en cuestión de segundos.",
     "notaExtra": "",
     "anexos": []
   },
@@ -220,10 +256,13 @@
     "mejorValorado": false,
     "youtubeId": "WCgM5Xb6QdI",
     "portada": "",
-    "sitio": "Rejilla metálica en cámara sellada con incinerador incorporado",
-    "resumen": "Antigua vasija cerámica de origen clásico de cuyo interior surgen periódicamente pequeñas criaturas hostiles y desfiguradas. Aunque parecen frágiles por separado, su aparición constante y la imposibilidad de destruir el recipiente mantienen una alerta permanente.",
+    "sitio": "Rejilla metálica en cámara sellada equipada con un incinerador",
+    "resumen": "Antigua vasija cerámica de origen desconocido que nadie ha logrado dañar. De su interior surgen cada cierto tiempo pequeñas criaturas hostiles, y basta alterar ligeramente su entorno para que la contención se vuelva crítica.",
     "notaExtra": "",
-    "anexos": []
+    "anexos": [
+      "assets/img/019/scp-019-01.png",
+      "assets/img/019/scp-019-02.png"
+    ]
   },
   {
     "id": "SCP-020",
@@ -232,8 +271,8 @@
     "mejorValorado": false,
     "youtubeId": "3AlRKuCE25c",
     "portada": "",
-    "sitio": "Cámara hermética en Sitio de Investigación Biológica-12",
-    "resumen": "Organismo fúngico de propagación rápida capaz de alterar los sentidos humanos para volverse completamente indetectable a simple vista. Solo las cámaras de vigilancia revelan hasta qué punto ha invadido un entorno y manipulado a quienes viven en él.",
+    "sitio": "Área-12 de Investigación Biológica",
+    "resumen": "Moho de propagación rápida capaz de engañar a los sentidos para volverse completamente invisible al ojo humano. Solo a través de una cámara se descubre lo que realmente ocurre dentro de los hogares que infecta.",
     "notaExtra": "",
     "anexos": []
   },
@@ -244,8 +283,8 @@
     "mejorValorado": false,
     "youtubeId": "dUkSbmcpuak",
     "portada": "",
-    "sitio": "Celda estándar ocupada por el huésped asignado",
-    "resumen": "Tatuaje de un dragón serpenteante que se desplaza libremente por la piel de un huésped humano como un organismo parásito. Puede transferirse a otra persona mediante contacto físico, aunque no todo cuerpo tolera su presencia.",
+    "sitio": "Celda de detención 217-A",
+    "resumen": "Tatuaje de un dragón oriental que se mueve por la piel de su huésped como un organismo vivo. Se transmite por contacto físico y altera a quien lo porta de formas inesperadas, aunque pocos logran resistir su presencia.",
     "notaExtra": "",
     "anexos": []
   },
@@ -256,10 +295,14 @@
     "mejorValorado": false,
     "youtubeId": "SfC7F0otAXc",
     "portada": "",
-    "sitio": "Sótano sellado de antiguo hospital bajo vigilancia armada",
-    "resumen": "Morgue subterránea abandonada en la que periódicamente reaparecen cadáveres humanos que despiertan e intentan escapar al exterior. Ninguno concuerda con registros de personas desaparecidas, y el origen de los cuerpos sigue siendo un misterio.",
+    "sitio": "Sótano de un antiguo hospital",
+    "resumen": "Morgue subterránea abandonada en la que aparecen cadáveres que despiertan e intentan escapar. Todos pertenecen a fallecidos de otros lugares, pero nadie ha descubierto cómo llegan hasta allí ni qué los devuelve a la vida.",
     "notaExtra": "",
-    "anexos": []
+    "anexos": [
+      "assets/img/022/scp-022-01.png",
+      "assets/img/022/scp-022-02.png",
+      "assets/img/022/scp-022-03.png"
+    ]
   },
   {
     "id": "SCP-023",
@@ -491,7 +534,11 @@
     "sitio": "Campus de ██████████",
     "resumen": "Escalera sin iluminación cuyo final nadie ha logrado alcanzar. Quienes han intentado explorarla descubrieron pronto que la oscuridad está lejos de ser lo más inquietante que esconde.",
     "notaExtra": "",
-    "anexos": []
+    "anexos": [
+      "assets/img/087/scp-087-01.png",
+      "assets/img/087/scp-087-02.png",
+      "assets/img/087/scp-087-03.png"
+    ]
   },
   {
     "id": "SCP-096",
@@ -532,7 +579,7 @@
     "mejorValorado": true,
     "youtubeId": "5I6vTJoym8Q",
     "portada": "",
-    "sitio": "Cámara de acero reforzado (5×5×5 m) en ácido clorhídrico",
+    "sitio": "Cámara de acero reforzado en ácido clorhídrico",
     "resumen": "Entidad reptiliana contenida en una cámara inundada de ácido. Su inteligencia y su odio hacia toda forma de vida inquietan a la Fundación casi tanto como lo que ocurre cuando intentan matarla.",
     "notaExtra": "",
     "anexos": [
