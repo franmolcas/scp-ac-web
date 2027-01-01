@@ -1,5 +1,5 @@
 // true = solo los de mejorValorado, false = todos los SCP
-const HERO_SOLO_ESPECIALES = true;
+const HERO_SOLO_ESPECIALES = false;
 // Tope de imágenes por carga para mantener constante el rendimiento y la velocidad
 const HERO_MAX_IMAGENES = 18;
 // Opcional: pega aquí rutas manuales de tus mejores capturas (ej. 'assets/img/682/scp-682-1.jpg')

@@ -204,7 +204,10 @@
     "sitio": "Zona precintada en su emplazamiento original",
     "resumen": "Enorme maraña de tuberías que llena por completo un antiguo almacén y no deja de crecer sin explicación. Nadie sabe del todo qué circula por su interior, pero reacciona con violencia ante cualquier intento de manipularlas. ",
     "notaExtra": "",
-    "anexos": []
+    "anexos": [
+      "assets/img/015/scp-015-01.png",
+      "assets/img/015/scp-015-02.png"
+    ]
   },
   {
     "id": "SCP-016",
@@ -247,7 +250,10 @@
     "sitio": "Caja metálica sumergida en tanque de polietileno",
     "resumen": "Pelota de goma roja idéntica a un juguete común que la Fundación mantiene sellada y sumergida bajo el agua. Parece completamente inofensiva, pero basta dejarla caer una sola vez para desatar el caos en cuestión de segundos.",
     "notaExtra": "",
-    "anexos": []
+    "anexos": [
+      "assets/img/018/scp-018-01.png",
+      "assets/img/018/scp-018-02.png"
+    ]
   },
   {
     "id": "SCP-019",
@@ -274,7 +280,10 @@
     "sitio": "Área-12 de Investigación Biológica",
     "resumen": "Moho de propagación rápida capaz de engañar a los sentidos para volverse completamente invisible al ojo humano. Solo a través de una cámara se descubre lo que realmente ocurre dentro de los hogares que infecta.",
     "notaExtra": "",
-    "anexos": []
+    "anexos": [
+      "assets/img/020/scp-020-01.png",
+      "assets/img/020/scp-020-02.png"
+    ]
   },
   {
     "id": "SCP-021",
@@ -286,7 +295,9 @@
     "sitio": "Celda de detención 217-A",
     "resumen": "Tatuaje de un dragón oriental que se mueve por la piel de su huésped como un organismo vivo. Se transmite por contacto físico y altera a quien lo porta de formas inesperadas, aunque pocos logran resistir su presencia.",
     "notaExtra": "",
-    "anexos": []
+    "anexos": [
+      "assets/img/021/scp-021-01.png"
+    ]
   },
   {
     "id": "SCP-022",
@@ -311,10 +322,14 @@
     "mejorValorado": false,
     "youtubeId": "mctXzIEbLaA",
     "portada": "",
-    "sitio": "Celda en intersección cerrada del Sitio-██ sin contacto visual",
-    "resumen": "Gran cánido de pelaje negro y ojos ardientes contenido en aislamiento estricto. Establecer contacto visual con la criatura sella una sentencia diferida que la Fundación todavía no ha encontrado manera de revertir.",
+    "sitio": "Sitio-██",
+    "resumen": "Enorme perro de pelaje negro y ojos ardientes encerrado en un cruce de pasillos. Basta cruzar la mirada con él una sola vez para poner en marcha una condena que nadie ha sabido evitar.",
     "notaExtra": "",
-    "anexos": []
+    "anexos": [
+      "assets/img/023/scp-023-01.png",
+      "assets/img/023/scp-023-02.png",
+      "assets/img/023/scp-023-03.png"
+    ]
   },
   {
     "id": "SCP-024",
@@ -323,10 +338,14 @@
     "mejorValorado": false,
     "youtubeId": "zAkfq1DtVpI",
     "portada": "",
-    "sitio": "Estudio de televisión abandonado bajo cierre perimetral",
-    "resumen": "Antiguo plató de televisión que alberga una pista de obstáculos con un presentador invisible. Quienes aceptan participar se ven arrastrados a una competición brutal cuyas reglas solo permiten salir con vida de una manera.",
+    "sitio": "Estudio de televisión abandonado",
+    "resumen": "Antiguo plató de televisión abandonado donde una voz por megafonía invita a todo el que entra a concursar. Aceptar el reto da paso a una competición brutal en la que quedar eliminado significa mucho más que perder.",
     "notaExtra": "",
-    "anexos": []
+    "anexos": [
+      "assets/img/024/scp-024-01.png",
+      "assets/img/024/scp-024-02.png",
+      "assets/img/024/scp-024-03.png"
+    ]
   },
   {
     "id": "SCP-025",
@@ -335,10 +354,12 @@
     "mejorValorado": false,
     "youtubeId": "l0KdnlUI7N0",
     "portada": "",
-    "sitio": "Cámara cerrada bajo vigilancia de acceso restringido",
-    "resumen": "Ropero de madera repleto de prendas de distintas épocas, todas ellas desgastadas, rasgadas o deterioradas. Quien se viste con cualquiera de ellas no tarda en comprobar que cada desperfecto de la tela parece anticipar su propio destino.",
+    "sitio": "Habitación de almacenamiento cerrada",
+    "resumen": "Antiguo armario de madera repleto de ropa de distintas épocas, toda visiblemente desgastada o rota. Parece solo un mueble lleno de prendas viejas, pero la Fundación lo mantiene cerrado por lo que ocurre horas después de vestir cualquiera de ellas.",
     "notaExtra": "",
-    "anexos": []
+    "anexos": [
+      "assets/img/025/scp-025-01.png"
+    ]
   },
   {
     "id": "SCP-026",
@@ -347,10 +368,14 @@
     "mejorValorado": false,
     "youtubeId": "_p68Hmf7tag",
     "portada": "",
-    "sitio": "Escuela pública clausurada bajo vigilancia continua",
-    "resumen": "Edificio escolar abandonado cuyos pasillos no coinciden con sus planos originales y cuyas paredes muestran inscripciones que aparecen y se borran solas. En sus aulas permanecen sujetos en un sueño profundo que nadie ha logrado interrumpir sin consecuencias.",
+    "sitio": "Escuela pública en ████",
+    "resumen": "Colegio abandonado donde los pasillos no coinciden con sus planos originales y en las paredes aparecen y se borran mensajes solos. En sus aulas permanecen varios jóvenes sumidos en un sueño profundo del que nadie ha logrado sacarlos sin consecuencias.",
     "notaExtra": "",
-    "anexos": []
+    "anexos": [
+      "assets/img/026/scp-026-01.png",
+      "assets/img/026/scp-026-02.png",
+      "assets/img/026/scp-026-03.jpeg"
+    ]
   },
   {
     "id": "SCP-027",
@@ -359,10 +384,13 @@
     "mejorValorado": false,
     "youtubeId": "PU-CyJQ5VZc",
     "portada": "",
-    "sitio": "Celda elevada de contención (5×5 m) con control de plagas",
-    "resumen": "Fenómeno anómalo que atrae de forma constante a roedores, insectos y otras alimañas hacia un único huésped humano. Lo más preocupante para la Fundación no es la plaga en sí, sino lo que sucede en el instante en que el portador muere.",
+    "sitio": "Celda elevada de contención",
+    "resumen": "Fenómeno que rodea de forma constante a una sola persona con un enjambre inagotable de ratas, insectos y otras alimañas. La Fundación hace todo lo posible por mantener con vida a su portador, pues nadie quiere comprobar qué pasa cuando muere.",
     "notaExtra": "",
-    "anexos": []
+    "anexos": [
+      "assets/img/027/scp-027-01.png",
+      "assets/img/027/scp-027-02.png"
+    ]
   },
   {
     "id": "SCP-028",
@@ -371,8 +399,8 @@
     "mejorValorado": false,
     "youtubeId": "mv_b6e5GLgA",
     "portada": "",
-    "sitio": "Antigua mina sellada bajo perímetro controlado",
-    "resumen": "Anomalía espacial invisible ubicada en un patio de almacenamiento abandonado que transmite conocimiento total y súbito sobre un tema aleatorio a quien entra en ella. Aunque a veces aporta datos triviales, la sobrecarga mental puede resultar devastadora.",
+    "sitio": "Antigua mina en el norte de Míchigan",
+    "resumen": "Pequeña zona invisible en un terreno abandonado que, con solo cruzarla, imprime en la mente un conocimiento total sobre un tema al azar. A veces revela datos absurdos y otras conocimientos de enorme valor, pero no todas las mentes soportan recibirlo.",
     "notaExtra": "",
     "anexos": []
   },
