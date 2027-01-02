@@ -402,7 +402,10 @@
     "sitio": "Antigua mina en el norte de Míchigan",
     "resumen": "Pequeña zona invisible en un terreno abandonado que, con solo cruzarla, imprime en la mente un conocimiento total sobre un tema al azar. A veces revela datos absurdos y otras conocimientos de enorme valor, pero no todas las mentes soportan recibirlo.",
     "notaExtra": "",
-    "anexos": []
+    "anexos": [
+      "assets/img/028/scp-028-01.png",
+      "assets/img/028/scp-028-02.png"
+    ]
   },
   {
     "id": "SCP-029",
@@ -411,10 +414,13 @@
     "mejorValorado": false,
     "youtubeId": "6HW0vUqvRQU",
     "portada": "",
-    "sitio": "Sector de contención subterráneo iluminado permanentemente",
-    "resumen": "Joven humanoide con una pigmentación completamente negra y una fuerza desproporcionada que se vuelve aún más peligrosa en la oscuridad. Su sola presencia ejerce una influencia letal sobre los hombres que se acercan a ella.",
+    "sitio": "Celda de contención con iluminación constante",
+    "resumen": "Mujer joven cubierta casi por completo de una pigmentación negra antinatural, tan letal en las sombras que permanece bajo focos constantes. Ningún hombre tiene permitido acercarse a ella, y el motivo va mucho más allá de su fuerza física.",
     "notaExtra": "",
-    "anexos": []
+    "anexos": [
+      "assets/img/029/scp-029-01.png",
+      "assets/img/029/scp-029-02.png"
+    ]
   },
   {
     "id": "SCP-030",
@@ -423,10 +429,13 @@
     "mejorValorado": false,
     "youtubeId": "NrYhOVsX-9A",
     "portada": "",
-    "sitio": "Sitio-17 (celda humanoide con iluminación regulable)",
-    "resumen": "Ser humanoide artificial, lampiño y de piel grisácea hallado en un sarcófago enterrado en Londres. Posee amplios conocimientos de ciencia e historia antigua, aunque entra en letargo cada vez que queda privado de luz.",
+    "sitio": "Sitio-17",
+    "resumen": "Diminuto ser artificial de piel grisácea descubierto en un antiguo sarcófago bajo las calles de Londres. Su intelecto abarca siglos de ciencia e historia, pero toda señal de vida desaparece de su cuerpo en el instante en que queda a oscuras.",
     "notaExtra": "",
-    "anexos": []
+    "anexos": [
+      "assets/img/030/scp-030-01.png",
+      "assets/img/030/scp-030-02.png"
+    ]
   },
   {
     "id": "SCP-031",
@@ -435,10 +444,14 @@
     "mejorValorado": false,
     "youtubeId": "t8DMV1gFyJc",
     "portada": "",
-    "sitio": "Sitio-77 (cámara estándar de contención humanoide)",
-    "resumen": "Organismo amorfo que adopta ante la mente de cualquier observador el aspecto y la voz de alguien a quien amó profundamente. A través de esa ilusión seduce y manipula a sus víctimas, ocultando una naturaleza mucho más perturbadora.",
+    "sitio": "Sitio-77",
+    "resumen": "Masa orgánica amorfa que proyecta en la mente de quien la observa el rostro y la voz de alguien a quien quiso. Bajo ese engaño seduce y aísla a sus víctimas, y muy pocos llegan a ver alguna vez lo que abrazan en realidad.",
     "notaExtra": "",
-    "anexos": []
+    "anexos": [
+      "assets/img/031/scp-031-01.png",
+      "assets/img/031/scp-031-02.png",
+      "assets/img/031/scp-031-03.png"
+    ]
   },
   {
     "id": "SCP-032",
@@ -447,10 +460,14 @@
     "mejorValorado": false,
     "youtubeId": "pU2o-5RPEaM",
     "portada": "",
-    "sitio": "Cámara estéril aislada de toda materia orgánica",
+    "sitio": "Unidad de Alojamiento Automatizado 535/15",
     "resumen": "Construcción humanoide de apariencia femenina fabricada con materiales sintéticos cuyo mero entorno comienza a marchitarse y morir a su alrededor. Afirma haber sido creada con un propósito concreto que la vincula a seres fuera del alcance de la Fundación.",
     "notaExtra": "",
-    "anexos": []
+    "anexos": [
+      "assets/img/032/scp-032-01.png",
+      "assets/img/032/scp-032-02.png",
+      "assets/img/032/scp-032-03.png"
+    ]
   },
   {
     "id": "SCP-033",
@@ -459,10 +476,12 @@
     "mejorValorado": false,
     "youtubeId": "WWwtUauEPuQ",
     "portada": "",
-    "sitio": "Hoja de papel única en cámara de seguridad sin equipos electrónicos",
-    "resumen": "Número entero desconocido que se sitúa entre dos valores convencionales y que ningún sistema matemático humano debería poder concebir. Cualquier soporte no preparado en el que se transcriba comienza a corromperse y desintegrarse en cuestión de segundos.",
+    "sitio": "Hoja de papel en una cámara de seguridad",
+    "resumen": "Número entero desconocido que se sitúa entre dos valores consecutivos y que ningún sistema matemático humano había detectado. Basta intentar anotarlo en un papel corriente o introducirlo en un ordenador para comprobar que no pertenece a este mundo.",
     "notaExtra": "",
-    "anexos": []
+    "anexos": [
+      "assets/img/033/scp-033-01.png"
+    ]
   },
   {
     "id": "SCP-034",
@@ -471,10 +490,13 @@
     "mejorValorado": false,
     "youtubeId": "U_UT_E4tzvM",
     "portada": "",
-    "sitio": "Cámara de seguridad de Sitio-██ bajo acceso restringido",
-    "resumen": "Antigua hoja de obsidiana de origen precolombino que permite adoptar temporalmente la apariencia física exacta de otra persona tras obtener una pequeña muestra de su piel. Aunque el efecto parece controlado en principio, los riesgos de una transformación imperfecta resultan brutales.",
+    "sitio": "Cámara de seguridad",
+    "resumen": "Antiguo cuchillo de obsidiana que permite adoptar temporalmente el aspecto exacto de otra persona al cortar un pequeño fragmento de su piel. Sin embargo, el proceso exige cumplir condiciones muy estrictas, y romper una sola tiene consecuencias brutales.",
     "notaExtra": "",
-    "anexos": []
+    "anexos": [
+      "assets/img/034/scp-034-01.png",
+      "assets/img/034/scp-034-02.png"
+    ]
   },
   {
     "id": "SCP-035",
@@ -483,10 +505,14 @@
     "mejorValorado": false,
     "youtubeId": "uiTYgLgOHa4",
     "portada": "",
-    "sitio": "Vitrina hermética de vidrio (10 cm) en cámara revestida de acero",
-    "resumen": "Máscara teatral de porcelana blanca que alterna expresiones de comedia y tragedia mientras segrega un fluido negro altamente corrosivo. Su capacidad para doblegar la voluntad de cualquiera que permanezca cerca la convierte en uno de los objetos más manipuladores bajo custodia.",
+    "sitio": "Vitrina hermética de vidrio",
+    "resumen": "Máscara teatral de porcelana blanca que alterna entre la comedia y la tragedia mientras rezuma un líquido negro y corrosivo. Su capacidad para doblegar la voluntad de cualquiera que permanezca cerca la convierte en una de las entidades más manipuladoras bajo custodia.",
     "notaExtra": "",
-    "anexos": []
+    "anexos": [
+      "assets/img/035/scp-035-01.png",
+      "assets/img/035/scp-035-02.png",
+      "assets/img/035/scp-035-03.png"
+    ]
   },
   {
     "id": "SCP-036",
@@ -495,10 +521,14 @@
     "mejorValorado": false,
     "youtubeId": "4Q3ZpMbm2gk",
     "portada": "",
-    "sitio": "Aeropuerto regional del norte de Irak bajo supervisión anual",
-    "resumen": "Vuelo anual de origen desconocido que transporta a un grupo de peregrinos hacia un destino imposible de rastrear por radar o satélite. Al regresar días después, los viajeros traen consigo una anomalía silenciosa que la Fundación vigila sin interferir.",
+    "sitio": "Sitio-22A",
+    "resumen": "Cada año, un avión de origen desconocido aterriza en una pista remota para recoger a un grupo de peregrinos y desaparecer de todo radar o satélite. Al regresar días después, los viajeros regresan al mismo lugar y el misterio de quiénes salen de la cabina sigue siendo un ritual que la Fundación observa sin interferir.",
     "notaExtra": "",
-    "anexos": []
+    "anexos": [
+      "assets/img/036/scp-036-01.png",
+      "assets/img/036/scp-036-02.png",
+      "assets/img/036/scp-036-03.png"
+    ]
   },
   {
     "id": "SCP-037",
@@ -507,10 +537,14 @@
     "mejorValorado": false,
     "youtubeId": "_K15yBXfhg4",
     "portada": "",
-    "sitio": "Sitio-32 (cámara subterránea con contención magnética y refrigeración)",
-    "resumen": "Estrella en miniatura de apenas cinco centímetros de diámetro suspendida mediante campos magnéticos bajo tierra. Su evolución térmica e inestabilidad progresiva mantienen en vilo a los investigadores ante lo que podría ocurrir si alcanza su siguiente fase.",
+    "sitio": "Sitio-32",
+    "resumen": "Estrella en miniatura de apenas cinco centímetros de diámetro suspendida por campos magnéticos bajo tierra. Su calor creciente y su inestabilidad mantienen en vilo a los investigadores ante lo que ocurrirá cuando alcance su siguiente fase.",
     "notaExtra": "",
-    "anexos": []
+    "anexos": [
+      "assets/img/037/scp-037-01.png",
+      "assets/img/037/scp-037-02.png",
+      "assets/img/037/scp-037-03.png"
+    ]
   },
   {
     "id": "SCP-038",
@@ -519,10 +553,14 @@
     "mejorValorado": false,
     "youtubeId": "-dCyb1deotY",
     "portada": "",
-    "sitio": "Recinto cerrado con riego automatizado y control de acceso",
-    "resumen": "Árbol de apariencia común capaz de clonar en cuestión de minutos casi cualquier objeto o ser vivo que entre en contacto con su corteza. A pesar de su utilidad aparente, la Fundación prohibió estrictamente replicar seres humanos tras comprobar qué les ocurre con el tiempo.",
+    "sitio": "Sitio-23",
+    "resumen": "Árbol en apariencia inofensivo de cuya corteza brotan, en cuestión de minutos, réplicas exactas de casi todo lo que entra en contacto con ella. Durante un tiempo pareció un recurso perfecto, hasta que las pruebas con personas obligaron a la Fundación a prohibirlas para siempre.",
     "notaExtra": "",
-    "anexos": []
+    "anexos": [
+      "assets/img/038/scp-038-01.jpg",
+      "assets/img/038/scp-038-02.jpg",
+      "assets/img/038/scp-038-03.png"
+    ]
   },
   {
     "id": "SCP-039",
@@ -531,10 +569,14 @@
     "mejorValorado": false,
     "youtubeId": "Z2hSc95ku04",
     "portada": "",
-    "sitio": "Sitio-77 (recinto de observación de fauna silvestre)",
-    "resumen": "Grupo de primates narigudos anatómicamente alterados, carentes de ojos y boca, que demuestran una inteligencia mecánica muy superior a la de su especie. Lo que más desconcierta a la Fundación es cómo sobreviven y quién pudo haberlos modificado así.",
+    "sitio": "Sitio-77",
+    "resumen": "Pequeño grupo de monos narigudos sin ojos ni boca que, guiándose por el tacto y el oído, manejan herramientas y mecanismos complejos con una destreza casi humana. No acabaron así por accidente, y el origen de sus alteraciones esconde una historia mucho más turbia.",
     "notaExtra": "",
-    "anexos": []
+    "anexos": [
+      "assets/img/039/scp-039-01.jpg",
+      "assets/img/039/scp-039-02.png",
+      "assets/img/039/scp-039-03.jpg"
+    ]
   },
   {
     "id": "SCP-049",
